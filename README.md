@@ -1,116 +1,95 @@
 # Hi 👋, I'm Abdulrahman Ashraf
 
-## 🚀 Android Developer | Software Developer | AI Enthusiast
+## Full-Stack Software Engineer | Java | Spring Boot | React | Python
 
 [![GitHub followers](https://img.shields.io/github/followers/Body811?label=Follow&style=social)](https://github.com/Body811)
 [![GitHub stars](https://img.shields.io/github/stars/Body811?label=Stars&style=social)](https://github.com/Body811)
 
 ---
 
-### 🎓 About Me
+### 👨‍💻 About Me
 
-I am a passionate **Mobile App Developer** with great expertise in **Native Android Development** and **Cross-Platform Mobile Development**. Currently pursuing my Bachelor's degree in Computer Science at Cairo University, I specialize in building robust, scalable mobile applications using modern technologies and clean architecture patterns.
+I'm a **Computer Science graduate from Cairo University (2025)** and a Full-Stack Software Engineer interested in building reliable, scalable, and maintainable applications.
 
-With hands-on experience in **Android (Java/Kotlin)**, **Flutter (Dart)**, and **AI/ML integration**, I create innovative solutions that deliver exceptional user experiences. Currently learning **Jetpack Compose** for modern Android UI development. I'm also skilled in backend development with **Spring Boot** and **FastAPI**, allowing me to build full-stack applications from concept to deployment.
+My primary focus is **backend development with Java and Spring Boot**, building RESTful APIs, implementing authentication and authorization, working with relational databases, and designing efficient backend services.
 
-**Key Strengths:**
-- 📱 Native Android development with MVVM architecture
-- 🌐 Cross-platform development using Flutter
-- 🤖 AI/ML integration in mobile applications
-- ⚡ RESTful API design and backend development
-- 🎯 Clean code practices and performance optimization
+I also work with **React** to build responsive user interfaces and use **Python** for backend development and AI/ML applications.
+
+**Areas of Interest:**
+- ⚙️ Backend development with Java and Spring Boot
+- 🌐 RESTful API design and development
+- 🔐 Authentication and authorization with Spring Security and JWT
+- 🗄️ Database design, SQL, and ORM technologies
+- ⚛️ Frontend development with React and Redux
+- 🐍 Python development and AI/ML integration
+- 📨 Asynchronous processing and message-driven systems
 
 ---
 
 ### 🛠️ Tech Stack
 
 #### Programming Languages
+
 ![Java](https://img.shields.io/static/v1?style=for-the-badge&message=Java&color=ED8B00&logo=openjdk&logoColor=FFFFFF&label=)
-![Kotlin](https://img.shields.io/static/v1?style=for-the-badge&message=Kotlin&color=7F52FF&logo=kotlin&logoColor=FFFFFF&label=)
 ![Python](https://img.shields.io/static/v1?style=for-the-badge&message=Python&color=3776AB&logo=python&logoColor=FFFFFF&label=)
 ![JavaScript](https://img.shields.io/static/v1?style=for-the-badge&message=JavaScript&color=F7DF1E&logo=javascript&logoColor=000000&label=)
-![Dart](https://img.shields.io/static/v1?style=for-the-badge&message=Dart&color=0175C2&logo=dart&logoColor=FFFFFF&label=)
+![Kotlin](https://img.shields.io/static/v1?style=for-the-badge&message=Kotlin&color=7F52FF&logo=kotlin&logoColor=FFFFFF&label=)
 ![C++](https://img.shields.io/static/v1?style=for-the-badge&message=C%2B%2B&color=00599C&logo=c%2B%2B&logoColor=FFFFFF&label=)
-![Rust](https://img.shields.io/static/v1?style=for-the-badge&message=Rust&color=000000&logo=rust&logoColor=FFFFFF&label=)
 
-#### Frameworks & Technologies
-![Android](https://img.shields.io/static/v1?style=for-the-badge&message=Android&color=3DDC84&logo=android&logoColor=FFFFFF&label=)
-![Flutter](https://img.shields.io/static/v1?style=for-the-badge&message=Flutter&color=02569B&logo=flutter&logoColor=FFFFFF&label=)
+#### Backend Development
+
 ![Spring Boot](https://img.shields.io/static/v1?style=for-the-badge&message=Spring%20Boot&color=6DB33F&logo=springboot&logoColor=FFFFFF&label=)
+![Spring Security](https://img.shields.io/static/v1?style=for-the-badge&message=Spring%20Security&color=6DB33F&logo=springsecurity&logoColor=FFFFFF&label=)
+![Hibernate](https://img.shields.io/static/v1?style=for-the-badge&message=Hibernate&color=59666C&logo=hibernate&logoColor=FFFFFF&label=)
 ![FastAPI](https://img.shields.io/static/v1?style=for-the-badge&message=FastAPI&color=009688&logo=fastapi&logoColor=FFFFFF&label=)
-![Firebase](https://img.shields.io/static/v1?style=for-the-badge&message=Firebase&color=FFCA28&logo=firebase&logoColor=000000&label=)
-![TensorFlow](https://img.shields.io/static/v1?style=for-the-badge&message=TensorFlow&color=FF6F00&logo=tensorflow&logoColor=FFFFFF&label=)
-![PyTorch](https://img.shields.io/static/v1?style=for-the-badge&message=PyTorch&color=EE4C2C&logo=pytorch&logoColor=FFFFFF&label=)
+![RabbitMQ](https://img.shields.io/static/v1?style=for-the-badge&message=RabbitMQ&color=FF6600&logo=rabbitmq&logoColor=FFFFFF&label=)
 
-#### Databases & Tools
+#### Frontend Development
+
+![React](https://img.shields.io/static/v1?style=for-the-badge&message=React&color=61DAFB&logo=react&logoColor=000000&label=)
+![Redux](https://img.shields.io/static/v1?style=for-the-badge&message=Redux%20Toolkit&color=764ABC&logo=redux&logoColor=FFFFFF&label=)
+![Tailwind CSS](https://img.shields.io/static/v1?style=for-the-badge&message=Tailwind%20CSS&color=06B6D4&logo=tailwindcss&logoColor=FFFFFF&label=)
+
+#### Databases
+
 ![PostgreSQL](https://img.shields.io/static/v1?style=for-the-badge&message=PostgreSQL&color=4169E1&logo=postgresql&logoColor=FFFFFF&label=)
+![MySQL](https://img.shields.io/static/v1?style=for-the-badge&message=MySQL&color=4479A1&logo=mysql&logoColor=FFFFFF&label=)
+![MongoDB](https://img.shields.io/static/v1?style=for-the-badge&message=MongoDB&color=47A248&logo=mongodb&logoColor=FFFFFF&label=)
 ![SQLite](https://img.shields.io/static/v1?style=for-the-badge&message=SQLite&color=003B57&logo=sqlite&logoColor=FFFFFF&label=)
+
+#### Tools & Technologies
+
 ![Docker](https://img.shields.io/static/v1?style=for-the-badge&message=Docker&color=2496ED&logo=docker&logoColor=FFFFFF&label=)
 ![Git](https://img.shields.io/static/v1?style=for-the-badge&message=Git&color=F05032&logo=git&logoColor=FFFFFF&label=)
 ![Postman](https://img.shields.io/static/v1?style=for-the-badge&message=Postman&color=FF6C37&logo=postman&logoColor=FFFFFF&label=)
-![Google Cloud](https://img.shields.io/static/v1?style=for-the-badge&message=Google%20Cloud&color=4285F4&logo=googlecloud&logoColor=FFFFFF&label=)
+![Maven](https://img.shields.io/static/v1?style=for-the-badge&message=Apache%20Maven&color=C71A36&logo=apachemaven&logoColor=FFFFFF&label=)
+![Swagger](https://img.shields.io/static/v1?style=for-the-badge&message=Swagger&color=85EA2D&logo=swagger&logoColor=000000&label=)
+![Firebase](https://img.shields.io/static/v1?style=for-the-badge&message=Firebase&color=FFCA28&logo=firebase&logoColor=000000&label=)
+
+#### Testing & AI/ML
+
+![JUnit 5](https://img.shields.io/static/v1?style=for-the-badge&message=JUnit%205&color=25A162&logo=junit5&logoColor=FFFFFF&label=)
+![Mockito](https://img.shields.io/static/v1?style=for-the-badge&message=Mockito&color=78A641&logo=mockito&logoColor=FFFFFF&label=)
+![TensorFlow](https://img.shields.io/static/v1?style=for-the-badge&message=TensorFlow&color=FF6F00&logo=tensorflow&logoColor=FFFFFF&label=)
+![PyTorch](https://img.shields.io/static/v1?style=for-the-badge&message=PyTorch&color=EE4C2C&logo=pytorch&logoColor=FFFFFF&label=)
 
 ---
 
 ### 🌟 Featured Projects
 
-#### 📱 Android Applications
-- **[Hacker News Reader](https://github.com/Body811/HackerNewsReader)** - Clean Architecture Android app with MVVM pattern
-- **[Movie Browsing App](https://github.com/Body811/MovieApp)** - Cross-platform Flutter app with Firebase integration
-- **[Market Data Analysis](https://github.com/Body811/MarketAnalysis)** - Kotlin app for profitable trading insights
+#### ⚙️ Backend & Full-Stack Development
 
-#### 🤖 AI & Backend Services
-- **[AI MicroService](https://github.com/Body811/AI-MicroService)** - FastAPI service with image search and recommendations
-- **[Orders & Notifications API](https://github.com/Body811/Orders-NotificationsApi)** - Spring Boot API with real-time notifications
+- **[Orders & Notifications API](https://github.com/Body811/Orders-NotificationsApi)** – Spring Boot backend project exploring asynchronous messaging and real-time notifications.
+- **[AI MicroService](https://github.com/Body811/AI-MicroService)** – Python FastAPI microservice featuring image similarity search and recommendation capabilities.
+
+#### 🌐 Full-Stack & Mobile Applications
+
+- **[Movie Browsing App](https://github.com/Body811/MovieApp)** – Flutter application integrating Firebase authentication and movie APIs.
+- **[Hacker News Reader](https://github.com/Body811/HackerNewsReader)** – Native Android application using MVVM, Retrofit, Room, and modern Android development practices.
+- **[Market Data Analysis](https://github.com/Body811/MarketAnalysis)** – Kotlin application for market data analysis.
 
 ---
 
 ### 🏆 Certifications
-- **Supervised Machine Learning** - Stanford University (Coursera)
-- **Digital Egypt Pioneers Program** - Mobile App Developer (Ministry of ICT)
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Body811&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Body811&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
----
-
-### 🔥 Streak Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Body811&theme=tokyonight&hide_border=false"/>
-</div>
-
----
-
-### 🌐 Connect with Me
-
-[![LinkedIn](https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=linkedin&logoColor=FFFFFF&label=)](https://linkedin.com/in/Abdulrahman-Ashraf)
-[![GitHub](https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=181717&logo=github&logoColor=FFFFFF&label=)](https://github.com/Body811)
-[![Email](https://img.shields.io/static/v1?style=for-the-badge&message=Email&color=EA4335&logo=gmail&logoColor=FFFFFF&label=)](mailto:Bodyashraf500@gmail.com)
-
----
-
-### 💡 Fun Facts
-- 🎓 Computer Science student at Cairo University
-- 🌍 Fluent in Arabic (Native) and English
-- 🚀 Passionate about Clean Architecture and Design Patterns
-- 🤖 AI/ML enthusiast with hands-on experience in TensorFlow and PyTorch
-- ⚡ Love optimizing performance and creating efficient solutions
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Body811&color=blueviolet&style=for-the-badge"/>
-</div>
-
----
-
-<div align="center">
-  <h3>⭐️ From <a href="https://github.com/Body811">Abdulrahman Ashraf</a></h3>
-</div>
+- **Supervised Machine Learning:
