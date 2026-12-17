@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Computer Science graduate from Cairo University (2025)** and a Full-Stack Software Engineer interested in building reliable, scalable, and maintainable applications.
+I'm a **Computer Science graduate from Cairo University** and a Full-Stack Software Engineer interested in building reliable, scalable, and maintainable applications.
 
 My primary focus is **backend development with Java and Spring Boot**, building RESTful APIs, implementing authentication and authorization, working with relational databases, and designing efficient backend services.
 
@@ -78,7 +78,7 @@ I also work with **React** to build responsive user interfaces and use **Python*
 ### 🌟 Featured Projects
 
 #### ⚙️ Backend & Full-Stack Development
-
+- **[ShopNow-Ecommerce](https://github.com/Body811/Shopnow-ecommerce)** – Full-stack e-commerce project built with Spring Boot and React, featuring secure authentication, order management, and Stripe payment integration.
 - **[Orders & Notifications API](https://github.com/Body811/Orders-NotificationsApi)** – Spring Boot backend project exploring asynchronous messaging and real-time notifications.
 - **[AI MicroService](https://github.com/Body811/AI-MicroService)** – Python FastAPI microservice featuring image similarity search and recommendation capabilities.
 
